@@ -1,0 +1,49 @@
+{
+  "text_banner": {
+    "banner1.jpg": "Prvý nadpis",
+    "banner2.jpg": "Druhý nadpis",
+    "banner3.jpg": "Tretí nadpis"
+  },
+  "portfolio": [
+    {
+      "image": "img/portfolio/1.jpg",
+      "title": "Web stránka 1",
+      "url": "https://example.com/1"
+    },
+    {
+      "image": "img/portfolio/2.jpg",
+      "title": "Web stránka 2",
+      "url": "https://example.com/2"
+    },
+    {
+      "image": "img/portfolio/3.jpg",
+      "title": "Web stránka 3",
+      "url": "https://example.com/3"
+    },
+    {
+      "image": "img/portfolio/4.jpg",
+      "title": "Web stránka 4",
+      "url": "https://example.com/4"
+    },
+    {
+      "image": "img/portfolio/5.jpg",
+      "title": "Web stránka 5",
+      "url": "https://example.com/5"
+    },
+    {
+      "image": "img/portfolio/6.jpg",
+      "title": "Web stránka 6",
+      "url": "https://example.com/6"
+    },
+    {
+      "image": "img/portfolio/7.jpg",
+      "title": "Web stránka 7",
+      "url": "https://example.com/7"
+    },
+    {
+      "image": "img/portfolio/8.jpg",
+      "title": "Web stránka 8",
+      "url": "https://example.com/8"
+    }
+  ]
+}
